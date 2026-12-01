@@ -55,13 +55,8 @@ const projects: Project[] = [
     name: "GOODSENSSE DIGITAL",
     description: "Social wellness software platforms and digital consulting ",
     role: "PRODUCT BUILDER",
-    titleUrl: "https://preciousdocuments.github.io/goodsensse/#goodsensse-digital",
     publicUrl: "https://preciousdocuments.github.io/goodsensse/#goodsensse-digital",
-    publicUrlLabel: "View website ↗",
-    projectLinks: [
-      { label: "Juicy Plum ↗", url: "http://preciousdocuments.github.io/juicyplum/" },
-    ],
-    projectNames: ["Inheritance", "Heritage", "Safe"],
+    publicUrlLabel: "View application suite",
     details: "Creating digital solutions and consulting for social welfare within diverse communities of Chicago and New York. Leveraging web platforms, data tools, and community building initiatives to promote social good and individual wellness.",
   },
   {
@@ -299,7 +294,7 @@ const ProductCatalog = () => {
                       rel="noopener noreferrer"
                       onClick={(event) => event.stopPropagation()}
                       onKeyDown={(event) => event.stopPropagation()}
-                      className="no-underline transition-colors group-hover:underline group-hover:underline-offset-4"
+                      className="no-underline transition-colors"
                     >
                       {project.name}
                     </a>

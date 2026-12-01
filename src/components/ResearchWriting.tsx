@@ -82,6 +82,10 @@ const writingCollections: WritingCollection[] = [
       {
         title: "Global Biotech Quantitative Analysis",
         papers: [
+          {
+            title: "Auditing Fairness in AI Cancer Diagnostics: A Quantitative Synthesis, Power Analysis",
+            url: "/auditing-fairness-ai-cancer-diagnostics.pdf",
+          },
           { title: "Biopharma Market Analysis in the 2020s Statistical Review", placeholder: true },
           { title: "Medical Device Market Analysis in the 2020s Statistical Review", placeholder: true },
           { title: "SaMD Market Analysis in the 2020s Statistical Review", placeholder: true },
@@ -149,7 +153,7 @@ const ResearchWriting = () => {
               {paper.title}
             </a>
           ) : (
-            <span className="font-serif-body text-base text-muted-foreground">
+            <span className={`font-serif-body text-base text-muted-foreground ${paper.placeholder ? "opacity-70" : ""}`}>
               {paper.title || placeholderStatus}
               {paper.title && (
                 <span className="italic">
