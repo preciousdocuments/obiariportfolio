@@ -93,7 +93,7 @@ const writingCollections: WritingCollection[] = [
             url: "/alternative-medicine-cancer-prognosis-chronic-health.pdf",
           },
           {
-            title: "Herbal Remedies in Cancer Care: A Critical Review of the Evidence, With a Case Study",
+            title: "Herbal Remedies in Cancer Care: A Critical Review Case Study Dandelions",
             url: "/herbal-remedies-cancer-care-critical-review.pdf",
           },
         ],
