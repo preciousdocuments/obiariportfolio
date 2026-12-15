@@ -86,6 +86,19 @@ const writingCollections: WritingCollection[] = [
         ],
       },
       {
+        title: "Alternative Health and Remedies",
+        papers: [
+          {
+            title: "Alternative Medicine and Natural Approaches in Cancer Prognosis and Chronic Health",
+            url: "/alternative-medicine-cancer-prognosis-chronic-health.pdf",
+          },
+          {
+            title: "Herbal Remedies in Cancer Care: A Critical Review of the Evidence, With a Case Study",
+            url: "/herbal-remedies-cancer-care-critical-review.pdf",
+          },
+        ],
+      },
+      {
         title: "Global Biotech Quantitative Analysis",
         papers: [
           {
