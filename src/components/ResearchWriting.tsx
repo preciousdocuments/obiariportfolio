@@ -77,7 +77,13 @@ const writingCollections: WritingCollection[] = [
     sections: [
       {
         title: "Clinical Analysis",
-        papers: [{ title: "174 Clinical Review of Duplicated Chronic Illness", placeholder: true }],
+        papers: [
+          { title: "174 Clinical Review of Duplicated Chronic Illness", placeholder: true },
+          {
+            title: "Safe, Low-Friction Integration of AI into Clinical Workflows: Privacy-Preserving Design, Necessity-Gated Deployment, and the Economics of Clinician Attention",
+            url: "/safe-low-friction-ai-clinical-workflows.pdf",
+          },
+        ],
       },
       {
         title: "Global Biotech Quantitative Analysis",
@@ -88,7 +94,10 @@ const writingCollections: WritingCollection[] = [
           },
           { title: "Biopharma Market Analysis in the 2020s Statistical Review", placeholder: true },
           { title: "Medical Device Market Analysis in the 2020s Statistical Review", placeholder: true },
-          { title: "SaMD Market Analysis in the 2020s Statistical Review", placeholder: true },
+          {
+            title: "Software as a Medical Device in the 2020s: A Quantitative Analysis of Clinical Trials",
+            url: "/software-as-a-medical-device-quantitative-analysis.pdf",
+          },
         ],
       },
     ],
@@ -140,7 +149,7 @@ const ResearchWriting = () => {
 
     return (
     <ul className="mt-3 space-y-2 pl-3">
-      {papers.map((paper) => (
+      {[...papers].sort((a, b) => Number(Boolean(b.url)) - Number(Boolean(a.url))).map((paper) => (
         <li key={paper.title || "forthcoming"}>
           {paper.url ? (
             <a

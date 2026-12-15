@@ -36,7 +36,7 @@ const projects: Project[] = [
     description: "A platform that matches New Yorkers by sport, level, and time into games on courts already booked.",
     role: "TEAM MEMBER",
     publicUrl: "https://preciousdocuments.github.io/hcdi-prototypes/open-spot.html",
-    publicUrlLabel: "View prototype ↗",
+    publicUrlLabel: "View prototype",
     teammates: ["Alara Dinc", "Lingkai", "Kobe Ko", "Yunji Park"],
     slides: "/open-spot-design-document.pdf",
   },
@@ -378,7 +378,7 @@ const ProductCatalog = () => {
                       onKeyDown={(event) => event.stopPropagation()}
                       className="font-serif-body text-base text-muted-foreground no-underline transition-colors hover:text-[#E89EB8] hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-1 focus-visible:outline-[#E89EB8]"
                     >
-                      {project.publicUrlLabel ?? "View details ↗"}
+                      {project.publicUrlLabel ?? "View details"}
                     </a>
                   )}
                   {project.publicUrl && project.projectLinks?.length ? (
@@ -491,7 +491,7 @@ const ProductCatalog = () => {
                     rel="noopener noreferrer"
                     className="font-serif-body text-base text-muted-foreground no-underline transition-colors hover:text-[#E89EB8] hover:underline hover:underline-offset-4"
                   >
-                    {additionalWorkProject.publicUrlLabel ?? "View details ↗"}
+                    {additionalWorkProject.publicUrlLabel ?? "View details"}
                   </a>
                 )}
                 {additionalWorkProject.slides && (
@@ -501,7 +501,7 @@ const ProductCatalog = () => {
                     rel="noopener noreferrer"
                     className="font-serif-body text-base text-muted-foreground no-underline transition-colors hover:text-[#E89EB8] hover:underline hover:underline-offset-4"
                   >
-                    View design slides ↗
+                    View design slides
                   </a>
                 )}
               </div>
