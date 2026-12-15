@@ -21,7 +21,7 @@ const ContactBanner = () => {
               Obiari Ugwu-Uche
             </span>
             <p className="mt-1 font-mono-meta text-[10px] tracking-tighter text-muted-foreground/70">
-              BSI Information UI/UX · BS Cognitive Science Philosophy
+              BSI Information UI/UX · BA Cognitive Science Philosophy
               <br />
               University of Michigan
             </p>
